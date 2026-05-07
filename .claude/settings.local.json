@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(xargs -I {} stat -f '%Sm %z %N' -t '%Y-%m-%d %H:%M' {})",
+      "Bash(gh auth:*)"
+    ]
+  }
+}

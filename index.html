@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#000000" />
+  <title>NY Girl's Spa & Peluquería</title>
+  <meta name="description" content="Catálogo digital — Spa y peluquería premium" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Italiana&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- LOGO INLINE (más fiel al original) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldG" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f4dca8"/>
+        <stop offset="40%" stop-color="#d4a857"/>
+        <stop offset="100%" stop-color="#9c7a30"/>
+      </linearGradient>
+
+      <symbol id="brand-logo" viewBox="0 0 800 800">
+        <!-- Botanical accents corners -->
+        <g opacity="0.25" stroke="#6b5535" stroke-width="1.3" fill="none" stroke-linecap="round">
+          <!-- Top-left flowers -->
+          <path d="M40 80 Q70 100 60 140 Q40 160 30 130"/>
+          <ellipse cx="50" cy="115" rx="14" ry="22" transform="rotate(-30 50 115)"/>
+          <ellipse cx="50" cy="115" rx="14" ry="22" transform="rotate(30 50 115)"/>
+          <ellipse cx="50" cy="115" rx="14" ry="22" transform="rotate(90 50 115)"/>
+          <path d="M50 200 Q30 250 60 290"/>
+          <path d="M70 320 L50 360"/>
+          <path d="M40 380 L60 410"/>
+          <!-- Top-right flowers -->
+          <path d="M740 50 Q700 70 720 110"/>
+          <ellipse cx="720" cy="90" rx="12" ry="20" transform="rotate(-20 720 90)"/>
+          <ellipse cx="720" cy="90" rx="12" ry="20" transform="rotate(60 720 90)"/>
+          <path d="M760 150 Q780 200 750 240"/>
+          <path d="M770 280 L740 320"/>
+          <!-- Bottom-left butterfly hint -->
+          <path d="M80 600 Q120 580 140 620 Q120 660 80 640 Q60 620 80 600 Z"/>
+          <path d="M140 620 Q180 600 200 640 Q180 680 140 660"/>
+          <path d="M120 620 L160 640"/>
+          <!-- Bottom-right -->
+          <path d="M650 700 Q700 690 720 720"/>
+          <ellipse cx="700" cy="710" rx="20" ry="14"/>
+          <path d="M680 740 Q700 770 730 750"/>
+        </g>
+
+        <!-- Center silhouette + flower -->
+        <g transform="translate(400, 400)">
+          <!-- Flower (5 petals) -->
+          <g transform="translate(0, -160)">
+            <ellipse cx="0" cy="-32" rx="22" ry="42" fill="url(#goldG)"/>
+            <ellipse cx="0" cy="-32" rx="22" ry="42" fill="url(#goldG)" transform="rotate(72)"/>
+            <ellipse cx="0" cy="-32" rx="22" ry="42" fill="url(#goldG)" transform="rotate(144)"/>
+            <ellipse cx="0" cy="-32" rx="22" ry="42" fill="url(#goldG)" transform="rotate(216)"/>
+            <ellipse cx="0" cy="-32" rx="22" ry="42" fill="url(#goldG)" transform="rotate(288)"/>
+            <!-- Stem -->
+            <path d="M 0 0 Q -8 30 -12 60" stroke="#9c7a30" stroke-width="3" fill="none"/>
+            <!-- Flower center -->
+            <circle cx="0" cy="0" r="10" fill="#7a5d24"/>
+            <circle cx="-3" cy="-3" r="2.5" fill="#3a2810"/>
+            <circle cx="4" cy="-1" r="2.5" fill="#3a2810"/>
+            <circle cx="0" cy="4" r="2.5" fill="#3a2810"/>
+            <circle cx="-4" cy="3" r="2" fill="#3a2810"/>
+            <circle cx="3" cy="4" r="2" fill="#3a2810"/>
+          </g>
+
+          <!-- Hair flowing back -->
+          <path d="M -55 -90
+                   Q -85 -60 -90 -10
+                   Q -95 50 -80 100
+                   Q -65 140 -45 145
+                   Q -25 145 -15 130
+                   Q -10 110 -22 90
+                   Q -35 65 -32 35
+                   Q -32 5 -42 -25
+                   Q -52 -55 -55 -90 Z"
+                fill="url(#goldG)"/>
+
+          <!-- Head profile facing right -->
+          <path d="M -22 -110
+                   Q -45 -100 -50 -75
+                   Q -55 -50 -40 -28
+                   Q -28 -10 -10 -2
+                   Q 5 5 22 6
+                   Q 38 5 45 -8
+                   Q 48 -22 42 -32
+                   Q 38 -45 35 -55
+                   Q 38 -75 30 -95
+                   Q 18 -115 0 -118
+                   Q -15 -118 -22 -110 Z"
+                fill="url(#goldG)"/>
+
+          <!-- Hair detail strands -->
+          <path d="M -78 -40 Q -95 0 -88 50 Q -78 90 -65 120"
+                stroke="#9c7a30" stroke-width="1.5" fill="none" opacity="0.55"/>
+          <path d="M -68 -20 Q -82 20 -78 60"
+                stroke="#9c7a30" stroke-width="1.2" fill="none" opacity="0.5"/>
+
+          <!-- Subtle face shadow -->
+          <path d="M 0 -25 Q 8 -22 12 -15" stroke="#7a5d24" stroke-width="1.5" fill="none" opacity="0.5"/>
+        </g>
+
+        <!-- "NY" text left side -->
+        <text x="170" y="450" font-family="'Cormorant Garamond', Georgia, serif"
+              font-size="120" font-weight="500" fill="#f5f5f5" text-anchor="middle"
+              letter-spacing="2">NY</text>
+
+        <!-- "GIRL'S" text right side -->
+        <text x="630" y="450" font-family="'Cormorant Garamond', Georgia, serif"
+              font-size="120" font-weight="500" fill="#f5f5f5" text-anchor="middle"
+              letter-spacing="2">GIRL'S</text>
+
+        <!-- "SPA & PELUQUERIA" subtitle -->
+        <text x="400" y="540" font-family="'Cormorant Garamond', Georgia, serif"
+              font-size="34" font-weight="300" fill="#f5f5f5" text-anchor="middle"
+              letter-spacing="14">SPA &amp; PELUQUERIA</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- PHONE FRAME WRAPPER -->
+  <div class="app-shell">
+
+    <!-- PRELOADER -->
+    <div id="preloader" class="preloader">
+      <div class="preloader-content">
+        <picture>
+          <source srcset="assets/logo.png" type="image/png">
+          <svg class="preloader-logo" viewBox="0 0 800 800" aria-label="NY Girl's Spa"><use href="#brand-logo"/></svg>
+        </picture>
+        <img src="assets/logo.png" class="preloader-logo logo-img" alt="NY Girl's" onerror="this.style.display='none'" />
+        <div class="loading-line"><span></span></div>
+      </div>
+    </div>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <a href="#cover" class="topbar-logo">
+        <img src="assets/logo.png" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'" />
+        <svg viewBox="0 0 800 800" style="display:none"><use href="#brand-logo"/></svg>
+      </a>
+      <div class="topbar-actions">
+        <a href="#mis-puntos" class="points-pill" id="pointsPill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <span id="pointsValue">0</span>
+        </a>
+        <button class="menu-btn" aria-label="Menu" id="menuBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- DRAWER MENU -->
+    <nav class="drawer" id="drawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Cerrar">×</button>
+      <ul class="drawer-menu">
+        <li><a href="#cover">Inicio</a></li>
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#cabello">Cabello</a></li>
+        <li><a href="#unas">Uñas</a></li>
+        <li><a href="#mirada">Mirada</a></li>
+        <li><a href="#mis-puntos">Mis Puntos ✦</a></li>
+        <li><a href="#rewards">Rewards</a></li>
+        <li><a href="#reservas">Reservar</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="https://www.instagram.com/ny_spaypeluqueria/" target="_blank" rel="noopener">Instagram</a>
+        <span>·</span>
+        <a href="https://www.tiktok.com/@nygirlspa" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </nav>
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+    <!-- COVER -->
+    <section id="cover" class="cover">
+      <div class="cover-media">
+        <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1080&q=80" alt="" />
+        <div class="cover-overlay"></div>
+      </div>
+      <div class="cover-corners">
+        <span class="cc tl">VOL · 01</span>
+        <span class="cc tr">2025</span>
+        <span class="cc bl">CATÁLOGO</span>
+        <span class="cc br">DIGITAL</span>
+      </div>
+
+      <div class="cover-content">
+        <picture class="cover-logo">
+          <img src="assets/logo.png" alt="NY Girl's" onerror="this.style.display='none'; document.getElementById('coverSvg').style.display='block'" />
+          <svg id="coverSvg" viewBox="0 0 800 800" style="display:none"><use href="#brand-logo"/></svg>
+        </picture>
+
+        <div class="ornament">
+          <span></span><span class="dot">◆</span><span></span>
+        </div>
+
+        <h1 class="cover-title">Belleza<br/><em>en cada detalle</em></h1>
+        <p class="cover-tagline">Donde tu belleza se convierte en arte</p>
+
+        <div class="cover-cta">
+          <a href="#categorias" class="btn btn-gold">
+            <span>Explorar Catálogo</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#reservas" class="btn btn-outline">Reservar Cita</a>
+          <a href="#mis-puntos" class="btn btn-rewards">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            <span>Mis Rewards</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="cover-scroll">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- CATEGORÍAS (Quick links / hub) -->
+    <section id="categorias" class="cats">
+      <div class="section-head">
+        <span class="kicker">— Categorías —</span>
+        <h2 class="head-title">Nuestro <em>universo</em></h2>
+        <p class="head-sub">Toca una categoría para descubrir los servicios</p>
+      </div>
+
+      <div class="cats-grid">
+        <a href="#cabello" class="cat-tile">
+          <div class="cat-img">
+            <img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?auto=format&fit=crop&w=600&q=80" alt="Cabello" loading="lazy"/>
+          </div>
+          <div class="cat-info">
+            <span class="cat-num">01</span>
+            <h3>Cabello</h3>
+            <span class="cat-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="#unas" class="cat-tile">
+          <div class="cat-img">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" alt="Uñas" loading="lazy"/>
+          </div>
+          <div class="cat-info">
+            <span class="cat-num">02</span>
+            <h3>Uñas</h3>
+            <span class="cat-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="#mirada" class="cat-tile">
+          <div class="cat-img">
+            <img src="https://images.unsplash.com/photo-1583241800698-9c2e7b8a9e9b?auto=format&fit=crop&w=600&q=80" alt="Mirada" loading="lazy"/>
+          </div>
+          <div class="cat-info">
+            <span class="cat-num">03</span>
+            <h3>Mirada</h3>
+            <span class="cat-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="#rewards" class="cat-tile vip">
+          <div class="cat-img">
+            <img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?auto=format&fit=crop&w=600&q=80" alt="VIP" loading="lazy"/>
+          </div>
+          <div class="cat-info">
+            <span class="cat-num">VIP</span>
+            <h3>Rewards</h3>
+            <span class="cat-arrow">→</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CABELLO -->
+    <section id="cabello" class="catalog">
+      <div class="cat-cover">
+        <div class="cat-cover-media">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Cabello"/>
+        </div>
+        <div class="cat-cover-info">
+          <span class="cat-tag">/ 01</span>
+          <h2 class="cat-h">Cabello</h2>
+          <p>Tu mayor accesorio merece atención profesional</p>
+        </div>
+      </div>
+
+      <div class="catalog-list">
+        <article class="prod">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Corte" loading="lazy"/>
+            <span class="prod-code">CAB · 001</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Corte & Estilo</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Cortes personalizados según la forma de tu rostro. Acabado profesional con peinado.</p>
+            <a href="#reservas" class="btn-product" data-service="Corte & Estilo">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prod">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=900&q=80" alt="Peinados" loading="lazy"/>
+            <span class="prod-code">CAB · 002</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Peinados</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Para eventos, fiestas o el día a día. Recogidos, ondas, alisados.</p>
+            <a href="#reservas" class="btn-product" data-service="Peinados">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prod featured">
+          <span class="prod-flag">★ Recomendado</span>
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=900&q=80" alt="Hidratación" loading="lazy"/>
+            <span class="prod-code">CAB · 003</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Hidratación Profunda</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Tratamiento intensivo que repara, nutre y restaura el cabello dañado.</p>
+            <a href="#reservas" class="btn-product" data-service="Hidratación Profunda">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prod">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Tratamientos" loading="lazy"/>
+            <span class="prod-code">CAB · 004</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Tratamientos Capilares</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Soluciones específicas: anti-caída, anti-frizz, brillo intenso.</p>
+            <a href="#reservas" class="btn-product" data-service="Tratamientos Capilares">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- UÑAS -->
+    <section id="unas" class="catalog">
+      <div class="cat-cover">
+        <div class="cat-cover-media">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80" alt="Uñas"/>
+        </div>
+        <div class="cat-cover-info">
+          <span class="cat-tag">/ 02</span>
+          <h2 class="cat-h">Uñas</h2>
+          <p>Manos y pies cuidados al detalle</p>
+        </div>
+      </div>
+
+      <div class="catalog-list">
+        <article class="prod">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=80" alt="Manicura" loading="lazy"/>
+            <span class="prod-code">UÑA · 001</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Manicura Clásica</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Limpieza, limado, cuidado de cutículas y esmaltado profesional.</p>
+            <a href="#reservas" class="btn-product" data-service="Manicura Clásica">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prod featured">
+          <span class="prod-flag">★ Bestseller</span>
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=80" alt="Mani Pedi" loading="lazy"/>
+            <span class="prod-code">UÑA · 002</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Manicura + Pedicura</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Combo completo de manos y pies con exfoliación e hidratación.</p>
+            <a href="#reservas" class="btn-product" data-service="Manicura + Pedicura">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prod">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=900&q=80" alt="Pedicura" loading="lazy"/>
+            <span class="prod-code">UÑA · 003</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Pedicura Spa</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Pedicura completa con baño relajante y masaje. Pies suaves.</p>
+            <a href="#reservas" class="btn-product" data-service="Pedicura Spa">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prod">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=900&q=80" alt="Diseños" loading="lazy"/>
+            <span class="prod-code">UÑA · 004</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Diseños Exclusivos</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Nail art personalizado: francesa, gemas, glitter. Diseños únicos.</p>
+            <a href="#reservas" class="btn-product" data-service="Diseños Exclusivos">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MIRADA -->
+    <section id="mirada" class="catalog">
+      <div class="cat-cover">
+        <div class="cat-cover-media">
+          <img src="https://images.unsplash.com/photo-1583241800698-9c2e7b8a9e9b?auto=format&fit=crop&w=900&q=80" alt="Mirada"/>
+        </div>
+        <div class="cat-cover-info">
+          <span class="cat-tag">/ 03</span>
+          <h2 class="cat-h">Mirada</h2>
+          <p>Tu mirada es tu sello</p>
+        </div>
+      </div>
+
+      <div class="catalog-list">
+        <article class="prod featured">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1583241800698-9c2e7b8a9e9b?auto=format&fit=crop&w=900&q=80" alt="Lifting de pestañas" loading="lazy"/>
+            <span class="prod-code">EYE · 001</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Lifting de Pestañas</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Curva tus pestañas naturales con efecto lifting de larga duración.</p>
+            <ul class="prod-feats">
+              <li>Sin extensiones</li>
+              <li>Pestañas más largas visualmente</li>
+              <li>Tinte incluido opcional</li>
+              <li>Duración 6-8 semanas</li>
+            </ul>
+            <a href="#reservas" class="btn-product" data-service="Lifting de Pestañas">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prod featured">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1571646034647-52e6ea84b28c?auto=format&fit=crop&w=900&q=80" alt="Laminado de cejas" loading="lazy"/>
+            <span class="prod-code">EYE · 002</span>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>Laminado de Cejas</h3>
+              <span class="prod-price">Consultar</span>
+            </div>
+            <p>Define, fija y estiliza tus cejas con un laminado profesional.</p>
+            <ul class="prod-feats">
+              <li>Forma definida y simétrica</li>
+              <li>Efecto de mayor densidad</li>
+              <li>Tinte y diseño incluidos</li>
+              <li>Duración 4-6 semanas</li>
+            </ul>
+            <a href="#reservas" class="btn-product" data-service="Laminado de Cejas">
+              <span>Reservar este servicio</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MIS PUNTOS (Dashboard) -->
+    <section id="mis-puntos" class="my-points">
+      <div class="section-head">
+        <span class="kicker">— Mi Cuenta —</span>
+        <h2 class="head-title">Mis <em>Puntos</em></h2>
+        <p class="head-sub">Gana 50 pts por cada visita</p>
+      </div>
+
+      <div class="points-card">
+        <div class="points-card-glow"></div>
+
+        <span class="points-tier-name" id="pointsTierName">Glow</span>
+        <div class="points-display">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <span class="points-num" id="pointsNum">0</span>
+          <span class="points-label">pts</span>
+        </div>
+
+        <div class="points-progress">
+          <div class="points-progress-bar">
+            <div class="points-progress-fill" id="progressFill"></div>
+          </div>
+          <div class="points-progress-info">
+            <span id="progressText">0 / 500 pts para Diva</span>
+          </div>
+        </div>
+
+        <div class="points-actions">
+          <button class="btn-visit" id="addVisitBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            <span>Registrar visita <strong>+50 pts</strong></span>
+          </button>
+          <button class="btn-reset" id="resetBtn" aria-label="Reiniciar">↻</button>
+        </div>
+      </div>
+
+      <!-- PRIZES -->
+      <div class="prizes-head">
+        <span class="kicker">— Catálogo de Premios —</span>
+        <h3 class="prizes-title">Canjea tus <em>puntos</em></h3>
+      </div>
+
+      <div class="prizes">
+        <article class="prize" data-cost="100">
+          <div class="prize-img">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy"/>
+            <span class="prize-cost">100 pts</span>
+          </div>
+          <div class="prize-info">
+            <h4>Manicura Clásica</h4>
+            <p>Servicio completo de manos</p>
+            <button class="btn-claim" data-prize="Manicura Clásica" data-cost="100">Canjear</button>
+          </div>
+        </article>
+
+        <article class="prize" data-cost="200">
+          <div class="prize-img">
+            <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy"/>
+            <span class="prize-cost">200 pts</span>
+          </div>
+          <div class="prize-info">
+            <h4>Hidratación Profunda</h4>
+            <p>Tratamiento capilar premium</p>
+            <button class="btn-claim" data-prize="Hidratación Profunda" data-cost="200">Canjear</button>
+          </div>
+        </article>
+
+        <article class="prize" data-cost="300">
+          <div class="prize-img">
+            <img src="https://images.unsplash.com/photo-1583241800698-9c2e7b8a9e9b?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy"/>
+            <span class="prize-cost">300 pts</span>
+          </div>
+          <div class="prize-info">
+            <h4>Lifting de Pestañas</h4>
+            <p>Mirada con efecto wow</p>
+            <button class="btn-claim" data-prize="Lifting de Pestañas" data-cost="300">Canjear</button>
+          </div>
+        </article>
+
+        <article class="prize" data-cost="400">
+          <div class="prize-img">
+            <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy"/>
+            <span class="prize-cost">400 pts</span>
+          </div>
+          <div class="prize-info">
+            <h4>Mani + Pedi Spa</h4>
+            <p>Combo completo de relax</p>
+            <button class="btn-claim" data-prize="Mani + Pedi Spa" data-cost="400">Canjear</button>
+          </div>
+        </article>
+
+        <article class="prize featured" data-cost="600">
+          <span class="prize-flag">★ Premium</span>
+          <div class="prize-img">
+            <img src="https://images.unsplash.com/photo-1571646034647-52e6ea84b28c?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy"/>
+            <span class="prize-cost">600 pts</span>
+          </div>
+          <div class="prize-info">
+            <h4>Pack Mirada Total</h4>
+            <p>Lifting + Laminado de cejas</p>
+            <button class="btn-claim" data-prize="Pack Mirada Total" data-cost="600">Canjear</button>
+          </div>
+        </article>
+
+        <article class="prize featured" data-cost="1000">
+          <span class="prize-flag">★ VIP</span>
+          <div class="prize-img">
+            <img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy"/>
+            <span class="prize-cost">1000 pts</span>
+          </div>
+          <div class="prize-info">
+            <h4>Día de Spa Completo</h4>
+            <p>Servicio a tu elección + bebida</p>
+            <button class="btn-claim" data-prize="Día de Spa Completo" data-cost="1000">Canjear</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- REWARDS -->
+    <section id="rewards" class="rewards">
+      <div class="section-head">
+        <span class="kicker">— Programa VIP —</span>
+        <h2 class="head-title">NY Girl's <em>Rewards</em></h2>
+        <p class="head-sub">Acumula puntos y desbloquea beneficios exclusivos</p>
+      </div>
+
+      <div class="tiers">
+        <article class="tier">
+          <div class="tier-top">
+            <span class="tier-num">01</span>
+            <span class="tier-line"></span>
+          </div>
+          <h3>Glow</h3>
+          <span class="tier-pts">0 — 500 pts</span>
+          <ul>
+            <li>10% en tu cumpleaños</li>
+            <li>1 punto por cada $1</li>
+            <li>Promociones especiales</li>
+          </ul>
+          <a href="#reservas" class="btn-product">
+            <span>Empezar a ganar</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="tier featured">
+          <span class="tier-flag">Más Popular</span>
+          <div class="tier-top">
+            <span class="tier-num">02</span>
+            <span class="tier-line"></span>
+          </div>
+          <h3>Diva</h3>
+          <span class="tier-pts">501 — 1500 pts</span>
+          <ul>
+            <li>15% descuento permanente</li>
+            <li>1.5 puntos por cada $1</li>
+            <li>Bienvenida premium</li>
+            <li>Reserva prioritaria</li>
+          </ul>
+          <a href="#reservas" class="btn-product">
+            <span>Subir de nivel</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="tier">
+          <div class="tier-top">
+            <span class="tier-num">03</span>
+            <span class="tier-line"></span>
+          </div>
+          <h3>Goddess</h3>
+          <span class="tier-pts">1500+ pts</span>
+          <ul>
+            <li>20% descuento permanente</li>
+            <li>2 puntos por cada $1</li>
+            <li>Servicio gratis cada 10 visitas</li>
+            <li>Eventos VIP</li>
+            <li>Regalo premium de cumpleaños</li>
+          </ul>
+          <a href="#reservas" class="btn-product">
+            <span>Reservar ahora</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESERVAS -->
+    <section id="reservas" class="booking">
+      <div class="booking-bg">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1080&q=80" alt=""/>
+        <div class="booking-overlay"></div>
+      </div>
+
+      <div class="section-head">
+        <span class="kicker">— Reservas —</span>
+        <h2 class="head-title">Tu próxima <em>cita</em></h2>
+        <p class="head-sub">Te confirmaremos por WhatsApp</p>
+      </div>
+
+      <form id="bookingForm" class="form">
+        <div class="field">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" />
+        </div>
+        <div class="field">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" required placeholder="+1 234 567 890" />
+        </div>
+        <div class="field">
+          <label for="servicio">Servicio</label>
+          <select id="servicio" name="servicio" required>
+            <option value="">Selecciona un servicio</option>
+            <optgroup label="Cabello">
+              <option>Corte & Estilo</option>
+              <option>Peinados</option>
+              <option>Hidratación Profunda</option>
+              <option>Tratamientos Capilares</option>
+            </optgroup>
+            <optgroup label="Uñas">
+              <option>Manicura Clásica</option>
+              <option>Manicura + Pedicura</option>
+              <option>Pedicura Spa</option>
+              <option>Diseños Exclusivos</option>
+            </optgroup>
+            <optgroup label="Mirada">
+              <option>Lifting de Pestañas</option>
+              <option>Laminado de Cejas</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required />
+          </div>
+          <div class="field">
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="hora" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="mensaje">Comentarios (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="3" placeholder="¿Algo que debamos saber?"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          <span>Enviar por WhatsApp</span>
+        </button>
+      </form>
+    </section>
+
+    <!-- CONTACT / SOCIAL -->
+    <section id="contacto" class="contact">
+      <div class="section-head">
+        <span class="kicker">— Síguenos —</span>
+        <h2 class="head-title">Conecta con <em>nosotros</em></h2>
+      </div>
+
+      <div class="socials">
+        <a href="https://www.instagram.com/ny_spaypeluqueria/" target="_blank" rel="noopener" class="social">
+          <div class="social-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+          <div class="social-text">
+            <span>Instagram</span>
+            <strong>@ny_spaypeluqueria</strong>
+          </div>
+          <span class="social-arrow">→</span>
+        </a>
+
+        <a href="https://www.tiktok.com/@nygirlspa" target="_blank" rel="noopener" class="social">
+          <div class="social-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/></svg>
+          </div>
+          <div class="social-text">
+            <span>TikTok</span>
+            <strong>@nygirlspa</strong>
+          </div>
+          <span class="social-arrow">→</span>
+        </a>
+
+        <a href="https://walink.co/0c8120" target="_blank" rel="noopener" class="social">
+          <div class="social-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </div>
+          <div class="social-text">
+            <span>WhatsApp</span>
+            <strong>Reserva directa</strong>
+          </div>
+          <span class="social-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="foot">
+      <picture class="foot-logo">
+        <img src="assets/logo.png" alt="" onerror="this.style.display='none'; document.getElementById('footSvg').style.display='block'" />
+        <svg id="footSvg" viewBox="0 0 800 800" style="display:none"><use href="#brand-logo"/></svg>
+      </picture>
+      <div class="ornament">
+        <span></span><span class="dot">◆</span><span></span>
+      </div>
+      <p class="foot-quote">"Tu belleza, nuestra pasión"</p>
+      <p class="foot-copy">© <span id="year"></span> NY Girl's Spa & Peluquería</p>
+    </footer>
+
+    <!-- BOTTOM CTA -->
+    <div class="cta-bar">
+      <a href="#reservas" class="cta-bar-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 7V3M16 7V3M3 11h18M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+        <span>Reservar Cita</span>
+      </a>
+      <a href="https://walink.co/0c8120" target="_blank" rel="noopener" class="cta-bar-btn whatsapp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448C18.6 23.794 23.94 18.46 23.94 11.9 23.93 5.34 18.6 0 12.05 0z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
